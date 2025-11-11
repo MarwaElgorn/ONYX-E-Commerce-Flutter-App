@@ -151,8 +151,8 @@ lib/
 
 ## 🧑‍🎓 Developer
 
-**Marwa [Marwa AbdelAal Mohamed Elgorn]**
-Frontend Flutter Developer
+**Marwa AbdelAal Mohamed Elgorn**
+Frontend Developer
 ITI Project — E-Commerce App (ONYX)
 
 ---
