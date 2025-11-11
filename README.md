@@ -151,7 +151,7 @@ lib/
 
 ## 🧑‍🎓 Developer
 
-**[Marwa AbdelAal Mohamed Elgorn]**
+**Marwa AbdelAal Mohamed Elgorn**
 
 Frontend Developer
 ITI Project — E-Commerce App (ONYX)
